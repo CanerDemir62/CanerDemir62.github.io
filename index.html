@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CNRGZD Labs • Indie Mobile Game Studio</title>
+  <meta name="description" content="CNRGZD Labs — Wonder Bloom ve ARROWBOUND mobil bulmaca oyunlarının bağımsız geliştirici stüdyosu." />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #131b33;
+      --surface-hover: #1a2544;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f6ff;
+      --muted: #9aa7c7;
+      --accent: #38bdf8;
+      --bloom: #34d399;
+      --arrow: #a78bfa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    header p {
+      max-width: 660px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      background: var(--surface-hover);
+    }
+    .game-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      width: fit-content;
+    }
+    .tag-bloom { background: rgba(52, 211, 153, 0.15); color: var(--bloom); }
+    .tag-arrow { background: rgba(167, 139, 250, 0.15); color: var(--arrow); }
+    .card h2 {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 22px;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #7e8bb0;
+      margin-bottom: 18px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+    }
+    .btn-soon {
+      background: rgba(167, 139, 250, 0.16);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      color: #ddd6fe;
+      cursor: default;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Indie Mobile Game Studio</div>
+      <h1>CNRGZD Labs</h1>
+      <p>
+        Zihin açıcı kelime oyunları ve minimalist mantık bulmacaları tasarlayan bağımsız mobil oyun stüdyosu.
+      </p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div>
+          <span class="game-tag tag-bloom">Puzzle • Word</span>
+          <h2>🌸 Wonder Bloom</h2>
+          <p>
+            Türkçe kelime bulmacasını huzurlu bir bahçe atmosferiyle birleştiren rahatlatıcı mobil oyun.
+            Kelimeleri keşfet, çiçeklerini büyüt ve yüzlerce bölümde zihnini tazele!
+          </p>
+          <div class="meta">com.wonderbloom.game • Google Play'de Yayında</div>
+        </div>
+        <a
+          class="btn btn-primary"
+          href="https://play.google.com/store/apps/details?id=com.wonderbloom.game"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google Play'den İndir
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="game-tag tag-arrow">Puzzle • Logic</span>
+          <h2>🏹 ARROWBOUND</h2>
+          <p>
+            Doğru oku doğru sırada hareket ettir, düğümleri çöz ve labirentten çık!
+            Minimalist tasarımı ve giderek zorlaşan mantık bulmacalarıyla global oyuncular için geliştirildi.
+          </p>
+          <div class="meta">com.cnrgzd.arrowbound • Yakında / Kapalı Test</div>
+        </div>
+        <span class="btn btn-soon">Yakında / Kapalı Test</span>
+      </article>
+    </main>
+
+    <footer>
+      <p>
+        © 2026 <strong>CNRGZD Labs</strong> •
+        <a href="https://www.instagram.com/cnrgzdlabs/" target="_blank" rel="noopener noreferrer">Instagram (@cnrgzdlabs)</a>
+        • <a href="/app-ads.txt">app-ads.txt</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
